@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHS Lost and Found - Turn In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Coppell High School <span>Lost &amp; Found</span></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">I Lost Something</a>
+    <a href="found.html">I Found Something</a>
+    <a href="claim.html">Check My Claim</a>
+    <a href="staff.html">Front Office</a>
+  </nav>
+
+  <main>
+    <div class="box">
+      <h2>Turn in a found item</h2>
+
+      <form id="foundForm">
+        <label for="foundName">What is it?</label>
+        <input type="text" id="foundName" placeholder="ex: water bottle" required>
+
+        <label for="foundCategory">Category</label>
+        <select id="foundCategory" required></select>
+
+        <label for="foundColor">Main color</label>
+        <select id="foundColor" required></select>
+
+        <label for="foundPlace">Where did you find it?</label>
+        <select id="foundPlace" required></select>
+
+        <label for="foundDate">When did you find it?</label>
+        <input type="date" id="foundDate" required>
+
+        <label for="foundTags">Tags (separate with commas)</label>
+        <input type="text" id="foundTags" placeholder="ex: hydro flask, stickers, metal">
+
+        <label for="foundDetails">Specific details</label>
+        <textarea id="foundDetails" placeholder="ex: has a sticker that says 'Coppell Band', found in classroom 209, name written on the bottom" required></textarea>
+
+        <label for="foundPhoto">Photo (optional)</label>
+        <input type="file" id="foundPhoto" accept="image/*">
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <div id="foundMessage"></div>
+    </div>
+  </main>
+
+  <footer>
+    Pick up items at the CHS front office before school, during lunch, or after school. Bring your student ID.<br>
+    Items not picked up after 30 days get donated.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

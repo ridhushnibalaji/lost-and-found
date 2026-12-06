@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHS Lost and Found - My Claim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Coppell High School <span>Lost &amp; Found</span></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">I Lost Something</a>
+    <a href="found.html">I Found Something</a>
+    <a href="claim.html">Check My Claim</a>
+    <a href="staff.html">Front Office</a>
+  </nav>
+
+  <main>
+    <div class="box">
+      <h2>Check Your Claim</h2>
+      <p>Enter the claim code you got from the "I lost something" page.</p>
+
+      <form id="checkForm">
+        <label for="checkCode">Claim code</label>
+        <input type="text" id="checkCode" placeholder="ex: CHS-1234" required>
+        <button type="submit">Check</button>
+      </form>
+
+      <div id="checkResult"></div>
+    </div>
+  </main>
+
+  <footer>
+    Pick up items at the CHS front office before school, during lunch, or after school. Bring your student ID.<br>
+    Items not picked up after 30 days get donated.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

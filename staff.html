@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHS Lost and Found - Front Office</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Coppell High School <span>Lost &amp; Found</span></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">I Lost Something</a>
+    <a href="found.html">I Found Something</a>
+    <a href="claim.html">Check My Claim</a>
+    <a href="staff.html">Front Office</a>
+  </nav>
+
+  <main>
+    <div class="box" id="loginBox">
+      <h2>Front office login</h2>
+      <form id="loginForm">
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+        <button type="submit">Log in</button>
+      </form>
+      <p class="hint">Demo password: cowboys</p>
+      <div id="loginMessage"></div>
+    </div>
+
+    <div class="hidden" id="staffArea">
+      <div class="box">
+        <h2>Claims waiting for review</h2>
+        <div id="claimList"></div>
+      </div>
+
+      <div class="box">
+        <h2>All items</h2>
+        <div id="itemList"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Pick up items at the CHS front office before school, during lunch, or after school. Bring your student ID.<br>
+    Items not picked up after 30 days get donated.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

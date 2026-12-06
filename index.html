@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHS Lost and Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Coppell High School <span>Lost &amp; Found</span></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">I Lost Something</a>
+    <a href="found.html">I Found Something</a>
+    <a href="claim.html">Check My Claim</a>
+    <a href="staff.html">Front Office</a>
+  </nav>
+
+  <main>
+    <div class="box">
+      <h2>What did you lose?</h2>
+
+      <form id="lostForm">
+        <label for="lostDesc">Describe it</label>
+        <input type="text" id="lostDesc" placeholder="ex: black hydro flask with stickers" required>
+
+        <label for="lostCategory">Category</label>
+        <select id="lostCategory" required></select>
+
+        <label for="lostColor">Main color</label>
+        <select id="lostColor" required></select>
+
+        <label>Where might you have lost it? (check all that apply)</label>
+        <div class="checks" id="lostPlaces"></div>
+
+        <label for="lostDate">About when did you lose it?</label>
+        <input type="date" id="lostDate">
+
+        <label for="lostDetails">Any other details to show it's yours?</label>
+        <textarea id="lostDetails" placeholder="ex: stickers, scratches, left in classroom 209, name written on it, what was inside" required></textarea>
+
+        <button type="submit">Search</button>
+      </form>
+    </div>
+
+    <div class="box hidden" id="resultsBox">
+      <h2>Possible matches</h2>
+      <p class="hint">If you think one is yours, you'll have to describe something about it that only the real owner would know.</p>
+      <div id="results"></div>
+    </div>
+  </main>
+
+  <footer>
+    Pick up items at the CHS front office before school, during lunch, or after school. Bring your student ID.<br>
+    Items not picked up after 30 days get donated.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
