@@ -1,31 +1,49 @@
+// lists for the dropdowns and checkboxes, change these to add more options
 const categories = ["Water Bottle", "Electronics", "Clothing", "Bag / Backpack", "Keys", "Wallet / ID", "Jewelry", "School Supplies", "Sports Gear", "Other"];
 const colors = ["Black", "White", "Gray", "Red", "Blue", "Green", "Yellow", "Orange", "Pink", "Purple", "Brown", "Silver", "Gold", "Multicolor"];
 const places = ["Cafeteria", "Library", "Main Gym", "Football Stadium", "Hallways", "Classroom", "Auditorium", "Locker Rooms", "Parking Lot", "Bus Loop", "Courtyard", "Band Hall"];
 
+// sample items so the site isnt empty the first time you open it
 const sampleItems = [
-  { id: 1, name: "Water bottle", category: "Water Bottle", color: "Black", place: "Cafeteria", date: "2026-11-20", tags: ["hydro flask", "stickers", "metal"], details: "Has a Taylor Swift sticker and a dent on the bottom", photo: "", status: "available" },
-  { id: 2, name: "AirPods case", category: "Electronics", color: "White", place: "Library", date: "2026-11-21", tags: ["airpods", "earbuds", "apple"], details: "Initials J.M. scratched on the back of the case", photo: "", status: "available" },
-  { id: 3, name: "Hoodie", category: "Clothing", color: "Red", place: "Main Gym", date: "2026-11-18", tags: ["hoodie", "sweatshirt", "coppell"], details: "Size M, says Coppell Soccer on the back", photo: "", status: "available" },
-  { id: 4, name: "Car keys", category: "Keys", color: "Silver", place: "Parking Lot", date: "2026-11-22", tags: ["keys", "toyota", "keychain"], details: "Keychain is a little rubber duck", photo: "", status: "available" },
-  { id: 5, name: "Calculator", category: "School Supplies", color: "Black", place: "Classroom", date: "2026-11-19", tags: ["ti-84", "calculator", "graphing"], details: "Name written on the back in silver sharpie: Priya", photo: "", status: "available" },
-  { id: 6, name: "Backpack", category: "Bag / Backpack", color: "Blue", place: "Bus Loop", date: "2026-11-23", tags: ["backpack", "jansport", "bag"], details: "Has a chemistry notebook and a pencil pouch with a cat on it inside", photo: "", status: "available" }
+  {id: 1, name: "AirPods Pro case", category: "Electronics", color: "White", place: "Library", date: "2026-12-14", tags: ["airpods", "earbuds", "apple", "qr code"], details: "Left earbud has a small scratch, case has a dent on the back near the hinge", photo: "photos/airpods.jpg", status: "available"},
+  {id: 2, name: "Leather backpack purse", category: "Bag / Backpack", color: "Brown", place: "Cafeteria", date: "2026-12-10", tags: ["purse", "leather", "backpack", "tan"], details: "Has a hair tie and a pack of gum in the front pocket, one strap is longer than the other", photo: "photos/bag.jpg", status: "available"},
+  {id: 3, name: "Baseball cap", category: "Clothing", color: "Green", place: "Football Stadium", date: "2026-12-05", tags: ["hat", "cap", "modal", "olive"], details: "Back strap is set to the tightest notch, small sweat stain inside the band", photo: "photos/cap.jpg", status: "available" },
+  {id: 4, name: "Wireless earbuds with cable", category: "Electronics", color: "White", place: "Bus Loop", date: "2026-12-11", tags: ["earbuds", "charger", "usb", "case"], details: "Earbuds are black inside the white case, cable has a velcro tie", photo: "photos/earbuds.jpg", status: "available"},
+  {id: 5, name: "Bunny handheld fan", category: "Electronics", color: "White", place: "Main Gym", date: "2026-12-03", tags: ["fan", "bunny", "rabbit", "mini fan"], details: "Has 3 speed settings, one of the bunny ears is slightly bent", photo: "photos/fan.jpg", status: "available" },
+  {id: 6, name: "Two fidget spinners", category: "Other", color: "Multicolor", place: "Classroom", date: "2026-12-09", tags: ["fidget spinner", "toy", "orange", "white"], details: "The orange one has a logo printed in the middle, the white one is blank", photo: "photos/fidgets.jpg", status: "available"},
+  {id: 7, name: "Glasses", category: "Other", color: "Purple", place: "Library", date: "2026-12-12", tags: ["glasses", "eyeglasses", "frames", "maroon"], details: "Prescription lenses, no case, frame is dark purple on the outside and red on the inside", photo: "photos/glasses.jpg", status: "available"},
+  {id: 8, name: "Running gloves", category: "Clothing", color: "Black", place: "Football Stadium", date: "2026-12-08", tags: ["gloves", "winter", "running", "touchscreen"], details: "Grip lines on the palms, small white arrow logo on the back of the left glove", photo: "photos/gloves.jpg", status: "available"},
+  {id: 9, name: "Bike helmet", category: "Sports Gear", color: "Pink", place: "Parking Lot", date: "2026-12-02", tags: ["helmet", "razor", "bike", "scooter"], details: "Inside padding is gray, chin strap buckle is black and a little scratched", photo: "photos/helmet.jpg", status: "available"},
+  {id: 10, name: "Hoodie", category: "Clothing", color: "Gray", place: "Hallways", date: "2026-12-15", tags: ["hoodie", "sweatshirt", "charcoal"], details: "Red logo on the chest, size medium, has a receipt in the front pocket", photo: "photos/hoodie.jpg", status: "available"},
+  {id: 11, name: "iPad with keyboard case", category: "Electronics", color: "Blue", place: "Classroom", date: "2026-12-16", tags: ["ipad", "tablet", "keyboard", "case"], details: "Dark navy keyboard case, orange pencil holder, lock screen is a picture of a dog", photo: "photos/ipad1.jpg", status: "available"},
+  {id: 12, name: "iPad with keyboard case", category: "Electronics", color: "Blue", place: "Library", date: "2026-12-17", tags: ["ipad", "tablet", "keyboard", "case"], details: "Lighter blue keyboard case, orange pencil holder, small crack in the bottom left corner of the screen", photo: "photos/ipad2.jpg", status: "available"},
+  {id: 13, name: "Apple Pencil", category: "Electronics", color: "White", place: "Auditorium", date: "2026-12-07", tags: ["apple pencil", "stylus", "pencil", "ipad"], details: "Tip is worn down, tiny bite marks near the flat side", photo: "photos/ipencil.jpg", status: "available"},
+  {id: 14, name: "iPhone in wallet case", category: "Electronics", color: "Brown", place: "Cafeteria", date: "2026-12-18", tags: ["iphone", "phone", "wallet case", "leather"], details: "Student ID and a gift card are in the card slot, gold ring holder on the back", photo: "photos/iphone.jpg", status: "available" },
+  {id: 15, name: "Striped lunch bag", category: "Bag / Backpack", color: "Black", place: "Cafeteria", date: "2026-12-04", tags: ["lunch bag", "lunchbox", "stripes", "cooler"], details: "Black and white stripes, gold zipper, had an empty water bottle and a fork inside", photo: "photos/lunchbag.jpg", status: "available"},
+  {id: 16, name: "Portable charger", category: "Electronics", color: "Black", place: "Bus Loop", date: "2026-12-06", tags: ["power bank", "charger", "battery", "portable"], details: "Company logo printed in white on the front, USB-C port on the side", photo: "photos/powerbank.jpg", status: "available"},
+  {id: 17, name: "Hiking backpack", category: "Bag / Backpack", color: "Gray", place: "Locker Rooms", date: "2026-12-13", tags: ["backpack", "high sierra", "bag", "school bag"], details: "Red zipper on the top pocket, has a math binder and a calculator inside", photo: "photos/schoolbag.jpg", status: "available"},
+  {id: 18, name: "Combat boots", category: "Clothing", color: "Black", place: "Locker Rooms", date: "2026-12-01", tags: ["boots", "shoes", "lace up", "leather"], details: "Women's size 7, white stitching around the soles, pull tabs on the back", photo: "photos/shoes1.jpg", status: "available"},
+  {id: 19, name: "New Balance sneakers", category: "Clothing", color: "Red", place: "Main Gym", date: "2026-12-09", tags: ["shoes", "sneakers", "new balance", "suede"], details: "Rust red suede with white laces, size 9, insoles are a little worn", photo: "photos/shoes2.jpg", status: "available"},
+  {id: 20, name: "Water bottle", category: "Water Bottle", color: "Blue", place: "Courtyard", date: "2026-12-11", tags: ["water bottle", "metal", "insulated", "teal"], details: "Teal with a white logo, spout lid, small dent near the bottom", photo: "photos/waterbottle.jpg", status: "available"}
 ];
 
+// everything is saved in localStorage for now
+// hopefully, will move this to a real database later so it works across devices.
 function getItems() {
-  let saved = localStorage.getItem("chsLostItems");
+  let saved = localStorage.getItem("chsDemoItems");
   if (saved) {
     return JSON.parse(saved);
   }
-  localStorage.setItem("chsLostItems", JSON.stringify(sampleItems));
+  localStorage.setItem("chsDemoItems", JSON.stringify(sampleItems));
   return sampleItems;
 }
 
 function saveItems(items) {
-  localStorage.setItem("chsLostItems", JSON.stringify(items));
+  localStorage.setItem("chsDemoItems", JSON.stringify(items));
 }
 
 function getClaims() {
-  let saved = localStorage.getItem("chsLostClaims");
+  let saved = localStorage.getItem("chsDemoClaims");
   if (saved) {
     return JSON.parse(saved);
   }
@@ -33,7 +51,26 @@ function getClaims() {
 }
 
 function saveClaims(claims) {
-  localStorage.setItem("chsLostClaims", JSON.stringify(claims));
+  localStorage.setItem("chsDemoClaims", JSON.stringify(claims));
+}
+
+// makes text safe to put on the page so people cant type html into the forms
+function findItem(items, id) {
+  for (let i = 0; i < items.length; i++) {
+    if (items[i].id === id) {
+      return items[i];
+    }
+  }
+  return null;
+}
+
+function findClaim(claims, code) {
+  for (let i = 0; i < claims.length; i++) {
+    if (claims[i].code === code) {
+      return claims[i];
+    }
+  }
+  return null;
 }
 
 function clean(text) {
@@ -42,9 +79,12 @@ function clean(text) {
   return div.innerHTML;
 }
 
+// fills in the dropdowns and checkboxes from the lists at the top
 function fillSelect(id, list) {
   let select = document.getElementById(id);
-  if (!select) return;
+  if (!select) {
+    return;
+  }
   select.innerHTML = '<option value="">Choose</option>';
   for (let i = 0; i < list.length; i++) {
     select.innerHTML += '<option value="' + list[i] + '">' + list[i] + '</option>';
@@ -53,7 +93,9 @@ function fillSelect(id, list) {
 
 function fillChecks(id, list) {
   let box = document.getElementById(id);
-  if (!box) return;
+  if (!box) {
+    return;
+  }
   for (let i = 0; i < list.length; i++) {
     box.innerHTML += '<label><input type="checkbox" value="' + list[i] + '"> ' + list[i] + '</label>';
   }
@@ -74,15 +116,24 @@ function tagsHtml(tags) {
   return html;
 }
 
+// claim codes look like CHS-1234
 function makeCode() {
   return "CHS-" + Math.floor(1000 + Math.random() * 9000);
 }
 
+// matching for lost items, category counts the most, then color and place
+// plus a point for every word in the description that matches the item
 function scoreItem(item, desc, category, color, checkedPlaces) {
   let score = 0;
-  if (item.category === category) score += 3;
-  if (item.color === color) score += 2;
-  if (checkedPlaces.includes(item.place)) score += 2;
+  if (item.category === category) {
+    score += 3;
+  }
+  if (item.color === color) {
+    score += 2;
+  }
+  if (checkedPlaces.includes(item.place)) {
+    score += 2;
+  }
 
   let words = desc.toLowerCase().split(" ");
   let itemWords = (item.name + " " + item.tags.join(" ")).toLowerCase();
@@ -101,6 +152,7 @@ fillSelect("foundCategory", categories);
 fillSelect("foundColor", colors);
 fillSelect("foundPlace", places);
 
+// search form, only shows items that are still available and were found after the day you lost it
 let lostForm = document.getElementById("lostForm");
 if (lostForm) {
   lostForm.addEventListener("submit", function (e) {
@@ -119,8 +171,12 @@ if (lostForm) {
     let matches = [];
     for (let i = 0; i < items.length; i++) {
       let item = items[i];
-      if (item.status !== "available") continue;
-      if (lostDate && item.date < lostDate) continue;
+      if (item.status !== "available") {
+        continue;
+      }
+      if (lostDate && item.date < lostDate) {
+        continue;
+      }
       let score = scoreItem(item, desc, category, color, checkedPlaces);
       if (score >= 3) {
         matches.push({ item: item, score: score });
@@ -147,6 +203,7 @@ function showMatches(matches) {
   let html = "";
   for (let i = 0; i < matches.length; i++) {
     let item = matches[i].item;
+    // turns the score into a percent so its easier to understand
     let percent = Math.min(100, Math.round(matches[i].score / 10 * 100));
     html += '<div class="item">' +
       photoHtml(item) +
@@ -173,6 +230,7 @@ function openClaim(id) {
   document.getElementById("claim" + id).classList.toggle("hidden");
 }
 
+// sending a claim, if you already claimed the item it just gives you your old code back
 function sendClaim(itemId) {
   let name = document.getElementById("cName" + itemId).value.trim();
   let studentId = document.getElementById("cId" + itemId).value.trim();
@@ -200,6 +258,7 @@ function sendClaim(itemId) {
     'Save this code. The front office will check your answer. Use "Check My Claim" to see if it got approved, then bring your student ID to pick it up.</div>';
 }
 
+// found item form, the date starts as today
 let foundForm = document.getElementById("foundForm");
 if (foundForm) {
   document.getElementById("foundDate").value = new Date().toISOString().slice(0, 10);
@@ -217,6 +276,7 @@ if (foundForm) {
   });
 }
 
+// makes photos smaller so they fit in localStorage
 function shrinkPhoto(file, done) {
   let reader = new FileReader();
   reader.onload = function () {
@@ -241,7 +301,9 @@ function addFoundItem(photo) {
   let parts = tagText.split(",");
   for (let i = 0; i < parts.length; i++) {
     let t = parts[i].trim().toLowerCase();
-    if (t) tags.push(t);
+    if (t) {
+      tags.push(t);
+    }
   }
 
   let items = getItems();
@@ -271,6 +333,7 @@ function addFoundItem(photo) {
   document.getElementById("foundMessage").innerHTML = '<div class="message">Thanks! Please drop the item off at the front office so the owner can pick it up.</div>';
 }
 
+// check my claim, looks up your code and tells you where your claim is at
 let checkForm = document.getElementById("checkForm");
 if (checkForm) {
   checkForm.addEventListener("submit", function (e) {
@@ -278,15 +341,18 @@ if (checkForm) {
     let code = document.getElementById("checkCode").value.trim().toUpperCase();
     let result = document.getElementById("checkResult");
     let claims = getClaims();
-    let claim = claims.find(function (c) { return c.code === code; });
+    let claim = findClaim(claims, code);
 
     if (!claim) {
       result.innerHTML = "<p>We couldn't find that code. Double check it.</p>";
       return;
     }
 
-    let item = getItems().find(function (it) { return it.id === claim.itemId; });
-    let itemName = item ? clean(item.name) : "your item";
+    let item = findItem(getItems(), claim.itemId);
+    let itemName = "your item";
+    if (item) {
+      itemName = clean(item.name);
+    }
 
     if (claim.status === "pending") {
       result.innerHTML = '<div class="message">Your claim for <b>' + itemName + '</b> is still being reviewed. Check back later!</div>';
@@ -300,6 +366,7 @@ if (checkForm) {
   });
 }
 
+// staff login, password is only checked here so its not really secure, just for the demo
 let loginForm = document.getElementById("loginForm");
 if (loginForm) {
   if (sessionStorage.getItem("chsStaff") === "yes") {
@@ -331,9 +398,13 @@ function showClaims() {
 
   for (let i = 0; i < claims.length; i++) {
     let c = claims[i];
-    if (c.status !== "pending" && c.status !== "approved") continue;
-    let item = items.find(function (it) { return it.id === c.itemId; });
-    if (!item) continue;
+    if (c.status !== "pending" && c.status !== "approved") {
+      continue;
+    }
+    let item = findItem(items, c.itemId);
+    if (!item) {
+      continue;
+    }
 
     let buttons = "";
     if (c.status === "pending") {
@@ -355,17 +426,22 @@ function showClaims() {
       '</div>';
   }
 
-  if (html === "") html = "<p>No claims right now.</p>";
+  if (html === "") {
+
+    html = "<p>No claims right now.</p>";
+
+  }
   document.getElementById("claimList").innerHTML = html;
 }
 
+// approving a claim takes the item out of the search so nobody else can claim it
 function setClaim(code, status) {
   let claims = getClaims();
   let items = getItems();
-  let claim = claims.find(function (c) { return c.code === code; });
+  let claim = findClaim(claims, code);
   claim.status = status;
 
-  let item = items.find(function (it) { return it.id === claim.itemId; });
+  let item = findItem(items, claim.itemId);
   if (status === "approved") {
     item.status = "claimed";
   }
@@ -379,13 +455,17 @@ function setClaim(code, status) {
   showAllItems();
 }
 
+// items older than 30 days get flagged so the office knows they can donate them
 function showAllItems() {
   let items = getItems();
   let html = "";
   for (let i = items.length - 1; i >= 0; i--) {
     let item = items[i];
     let days = Math.floor((new Date() - new Date(item.date)) / 86400000);
-    let oldNote = days > 30 && item.status === "available" ? ' <span class="match">(over 30 days, ready to donate)</span>' : "";
+    let oldNote = "";
+    if (days > 30 && item.status === "available") {
+      oldNote = ' <span class="match">(over 30 days, ready to donate)</span>';
+    }
 
     html += '<div class="item">' +
       photoHtml(item) +
@@ -399,13 +479,21 @@ function showAllItems() {
       '</div>' +
       '</div>';
   }
-  if (html === "") html = "<p>No items yet.</p>";
+  if (html === "") {
+    html = "<p>No items yet.</p>";
+  }
   document.getElementById("itemList").innerHTML = html;
 }
 
 function removeItem(id) {
-  let items = getItems().filter(function (it) { return it.id !== id; });
-  saveItems(items);
+  let items = getItems();
+  let newItems = [];
+  for (let i = 0; i < items.length; i++) {
+    if (items[i].id !== id) {
+      newItems.push(items[i]);
+    }
+  }
+  saveItems(newItems);
   showAllItems();
   showClaims();
 }

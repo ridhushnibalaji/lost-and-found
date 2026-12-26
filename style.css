@@ -9,6 +9,7 @@ body {
   color: #222;
 }
 
+/* header and nav */
 header {
   background: #000;
   color: white;
@@ -54,6 +55,7 @@ main {
   padding: 0 15px;
 }
 
+/* white boxes that hold each section */
 .box {
   background: white;
   padding: 20px;
@@ -66,6 +68,7 @@ h2 {
   margin-top: 0;
 }
 
+/* forms */
 label {
   display: block;
   font-weight: bold;
@@ -130,6 +133,7 @@ button.gray {
   background: #777;
 }
 
+/* item cards, used for search results and the staff page */
 .item {
   display: flex;
   gap: 15px;
@@ -162,6 +166,7 @@ button.gray {
   margin: 0 0 5px;
 }
 
+/* little tags under each item */
 .tag {
   display: inline-block;
   background: #000;
@@ -192,6 +197,7 @@ button.gray {
   margin-top: 15px;
 }
 
+/* claim code */
 .code {
   font-size: 24px;
   font-weight: bold;
@@ -211,6 +217,7 @@ button.gray {
   margin: 5px 0;
 }
 
+/* used to hide and show things with js */
 .hidden {
   display: none;
 }
@@ -222,6 +229,7 @@ footer {
   font-size: 14px;
 }
 
+/* styling for phones */
 @media (max-width: 600px) {
   .item {
     flex-direction: column;
