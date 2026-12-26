@@ -210,7 +210,7 @@ function showMatches(matches) {
       '<div>' +
       '<h3>' + clean(item.name) + '</h3>' +
       '<p class="match">' + percent + '% match</p>' +
-      '<p>' + item.color + ' &middot; ' + item.category + '</p>' +
+      '<p>' + item.color + ', ' + item.category + '</p>' +
       '<p>Found at: ' + item.place + ' on ' + item.date + '</p>' +
       tagsHtml(item.tags) +
       '<br><button class="small" onclick="openClaim(' + item.id + ')">This might be mine</button>' +
@@ -417,8 +417,8 @@ function showClaims() {
     html += '<div class="item">' +
       photoHtml(item) +
       '<div>' +
-      '<h3>' + clean(item.name) + ' <span class="hint">(' + c.code + ' - ' + c.status + ')</span></h3>' +
-      '<p><b>' + clean(c.name) + '</b> &middot; ID: ' + clean(c.studentId) + '</p>' +
+      '<h3>' + clean(item.name) + '</h3>' +
+      '<p><b>' + clean(c.name) + '</b>, ID: ' + clean(c.studentId) + '</p>' +
       '<p><b>They said:</b> ' + clean(c.detail) + '</p>' +
       '<p class="details"><b>Specific details:</b> ' + clean(item.details) + '</p>' +
       buttons +
@@ -471,7 +471,7 @@ function showAllItems() {
       photoHtml(item) +
       '<div>' +
       '<h3>' + clean(item.name) + oldNote + '</h3>' +
-      '<p>' + item.color + ' &middot; ' + item.category + ' &middot; ' + item.place + ' &middot; ' + item.date + '</p>' +
+      '<p>' + item.color + ', ' + item.category + ', ' + item.place + ', ' + item.date + '</p>' +
       '<p>Status: <b>' + item.status + '</b></p>' +
       '<p class="details"><b>Specific details:</b> ' + clean(item.details) + '</p>' +
       tagsHtml(item.tags) +

@@ -186,8 +186,8 @@ button.gray {
 }
 
 .message {
-  background: #e8f7e8;
-  border: 1px solid #5cb85c;
+  background: white;
+  border: 1px solid #c8102e;
   padding: 12px;
   border-radius: 6px;
   margin-top: 15px;
