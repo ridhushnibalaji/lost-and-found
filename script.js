@@ -237,8 +237,8 @@ function sendClaim(itemId) {
   let detail = document.getElementById("lostDetails").value.trim();
   let msg = document.getElementById("cMsg" + itemId);
 
-  if (!name || !studentId || detail.length < 10) {
-    msg.innerHTML = "<p>Please fill in your name and student ID, and add some details about your item in the box above.</p>";
+  if (!name || !studentId) {
+    msg.innerHTML = "<p>Please fill in your name and student ID.</p>";
     return;
   }
 
