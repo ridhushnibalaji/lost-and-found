@@ -497,3 +497,31 @@ function removeItem(id) {
   showAllItems();
   showClaims();
 }
+
+// slide in menu for phones, closes with the x, the dark area, or the escape key
+let menuBtn = document.getElementById("menuBtn");
+let menuClose = document.getElementById("menuClose");
+
+function openMenu() {
+  document.body.classList.add("menu-open");
+  menuBtn.setAttribute("aria-expanded", "true");
+  menuClose.focus();
+}
+
+function closeMenu() {
+  if (!document.body.classList.contains("menu-open")) {
+    return;
+  }
+  document.body.classList.remove("menu-open");
+  menuBtn.setAttribute("aria-expanded", "false");
+  menuBtn.focus();
+}
+
+menuBtn.addEventListener("click", openMenu);
+menuClose.addEventListener("click", closeMenu);
+document.getElementById("menuShade").addEventListener("click", closeMenu);
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape") {
+    closeMenu();
+  }
+});

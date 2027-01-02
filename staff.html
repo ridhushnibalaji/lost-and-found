@@ -12,16 +12,28 @@
   </header>
 
   <nav>
-    <a href="index.html">I Lost Something</a>
-    <a href="found.html">I Found Something</a>
-    <a href="claim.html">Check My Claim</a>
-    <a href="staff.html">Front Office</a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuLinks">&#9776; Menu</button>
+    <!-- regular links on computers, slides in from the side on phones -->
+    <div class="menu-links" id="menuLinks">
+      <button type="button" class="menu-close" id="menuClose" aria-label="Close menu">&times;</button>
+      <a href="index.html">I Lost Something</a>
+      <a href="found.html">I Found Something</a>
+      <a href="claim.html">Check My Claim</a>
+    </div>
+    <a href="staff.html" aria-current="page" class="staff-link" aria-label="Front office login" title="Front office login">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"></path>
+      </svg>
+    </a>
   </nav>
+  <div class="menu-shade" id="menuShade"></div>
 
   <main>
     <!-- login, only for the demo -->
     <div class="box" id="loginBox">
       <h2>Front office login</h2>
+      <p class="notice">This page is only for front office staff and admins. Students don't need to log in.</p>
       <form id="loginForm">
         <label for="password">Password</label>
         <input type="password" id="password" required>
@@ -44,11 +56,6 @@
       </div>
     </div>
   </main>
-
-  <footer>
-    Pick up items at the CHS front office before school, during lunch, or after school. Bring your student ID.<br>
-    Items not picked up after 30 days get donated.
-  </footer>
 
   <script src="script.js"></script>
 </body>

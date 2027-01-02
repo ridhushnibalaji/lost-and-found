@@ -35,18 +35,47 @@ header p {
 nav {
   background: #c8102e;
   text-align: center;
-  padding: 10px;
+  padding: 10px 60px;
+  position: relative;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  margin: 0 15px;
   font-weight: bold;
 }
 
-nav a:hover {
+.menu-links a {
+  margin: 0 15px;
+}
+
+.menu-links a:hover,
+.menu-links a[aria-current="page"] {
   text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* front office symbol on the right side of the menu */
+.staff-link {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  padding: 6px;
+  border-radius: 50%;
+}
+
+.staff-link:hover,
+.staff-link[aria-current="page"] {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* these only show up on phones */
+.menu-btn,
+.menu-close,
+.menu-shade {
+  display: none;
 }
 
 main {
@@ -218,11 +247,15 @@ button.gray {
   display: none;
 }
 
-footer {
-  text-align: center;
-  padding: 20px;
-  color: #666;
-  font-size: 14px;
+/* info message at the top of a page */
+.notice {
+  background: #fff3f3;
+  border-left: 4px solid #c8102e;
+  border-radius: 4px;
+  padding: 12px 15px;
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.5;
 }
 
 /* styling for phones */
@@ -231,8 +264,88 @@ footer {
     flex-direction: column;
   }
 
-  nav a {
+  nav {
+    text-align: left;
+    padding: 6px 12px;
+  }
+
+  .menu-btn {
+    display: inline-block;
+    margin: 0;
+    padding: 10px 8px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  /* the menu waits off the left side of the screen until its opened */
+  .menu-links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    max-width: 80%;
+    background: white;
+    padding-top: 60px;
+    overflow-y: auto;
+    z-index: 20;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.25s, visibility 0.25s;
+  }
+
+  .menu-open .menu-links {
+    transform: none;
+    visibility: visible;
+    transition: transform 0.25s;
+  }
+
+  .menu-links a {
     display: block;
-    margin: 5px 0;
+    margin: 0;
+    padding: 16px 20px;
+    color: #222;
+    border-bottom: 1px solid #ddd;
+    border-left: 5px solid transparent;
+  }
+
+  .menu-links a[aria-current="page"] {
+    color: #c8102e;
+    background: #fff3f3;
+    border-left-color: #c8102e;
+    text-decoration: none;
+  }
+
+  .menu-close {
+    display: block;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    margin: 0;
+    padding: 4px 14px;
+    font-size: 30px;
+    background: none;
+    color: #222;
+  }
+
+  /* dark see through layer behind the menu, tap it to close */
+  .menu-shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s, visibility 0.25s;
+  }
+
+  .menu-open .menu-shade {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .menu-open {
+    overflow: hidden;
   }
 }
